@@ -11,3 +11,20 @@
 10. If suitable, add documentation in wiki
 
 The reviewer has to check for errors and if the pull request fulfills the issue according to our definition of done.
+
+# Definition of Done 
+
+## For implementation story
+
+- [ ] Functionality implemented
+- [ ] Functionality manually tested
+- [ ] Unit test written (if reasonable)
+- [ ] Change reviewed
+- [ ] Change merged
+- [ ] Documentation updated accordingly
+
+
+## For other story
+- [ ] Findings documented
+- [ ] Findings reviewed by team
+
