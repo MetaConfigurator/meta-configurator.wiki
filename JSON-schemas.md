@@ -1,10 +1,10 @@
 JSON Schema is a vocabulary that allows you to validate, annotate, and manipulate JSON documents. It is used to define the structure, content, and semantics of a JSON document, and it provides a way to validate that a given JSON document is valid against a given schema. JSON Schema is also a powerful tool for data modeling, enabling developers to define the structure of their data and ensure that it is consistent and valid.
 
-[[JSON Schema](https://json-schema.org/)](https://json-schema.org/)
+[JSON Schema](https://json-schema.org/)
 
 In depth tutorial can be found here: 
 
-[[Understanding JSON Schema — Understanding JSON Schema 2020-12 documentation](https://json-schema.org/understanding-json-schema/)](https://json-schema.org/understanding-json-schema/)
+[Understanding JSON Schema — Understanding JSON Schema 2020-12 documentation](https://json-schema.org/understanding-json-schema/)
 
 ## Why JSON Schema for YAML?
 
@@ -84,7 +84,7 @@ color: Brown
 
 - There is an extension specifically for YAML:
     
-    [[YAML Schema — ASDF Standard 1.5.0 documentation](https://asdf-standard.readthedocs.io/en/1.5.0/schemas/yaml_schema.html)](https://asdf-standard.readthedocs.io/en/1.5.0/schemas/yaml_schema.html)
+    [YAML Schema — ASDF Standard 1.5.0 documentation](https://asdf-standard.readthedocs.io/en/1.5.0/schemas/yaml_schema.html)
     
     I don’t know if we need that, seems only nice to have
     
