@@ -1,3 +1,5 @@
+# JSON schema
+
 JSON Schema is a vocabulary that allows you to validate, annotate, and manipulate JSON documents. It is used to define the structure, content, and semantics of a JSON document, and it provides a way to validate that a given JSON document is valid against a given schema. JSON Schema is also a powerful tool for data modeling, enabling developers to define the structure of their data and ensure that it is consistent and valid.
 
 [JSON Schema](https://json-schema.org/)
@@ -95,3 +97,7 @@ color: Brown
     - Some more features
     - Uses an old version of json schema, doesn’t support many of the features
     - **Markdown support** which would be nice for our GUI
+
+# Type Schema
+
+# Apache Avro
