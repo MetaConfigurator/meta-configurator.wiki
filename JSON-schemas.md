@@ -101,3 +101,83 @@ color: Brown
 # Type Schema
 
 # Apache Avro
+**A data serialization system**
+
+Avro is an open source project that provides data serialization and data exchange services for Apache Hadoop.With the serialization service, programs can efficiently serialize data into files or into messages.Avro handles schema changes like missing fields, added fields and changed fields; as a result, old programs can read new data and new programs can read old data. 
+
+Apache Avro is a compact binary data serialization format providing varied data structures. Avro uses JSON notation schemas to serialize/deserialize data. Avro data is stored in a container file (an .avro file) and its schema (the .avsc file) is stored with the data file.
+
+### Avro Schemas
+
+Avro depends heavily on its schema. It allows every data to be written with no prior knowledge of the schema. It serializes fast and the resulting serialized data is lesser in size. Schema is stored along with the Avro data in a file for any further processing.
+
+These schemas describe the following details −
+- type of file (record by default)
+- location of record
+- name of the record
+- fields in the record with their corresponding data types
+
+### General Working of Avro
+- **Step 1** − Create schemas. Here you need to design Avro schema according to your data.
+- **Step 2** − Read the schemas into your program. It is done in two ways −
+  - [By Generating a Class Corresponding to Schema](https://www.tutorialspoint.com/avro/serialization_by_generating_class.htm) − Compile the schema using Avro. This generates a class file corresponding to the schema
+  - [By Using Parsers Library](https://www.tutorialspoint.com/avro/serialization_using_parsers.htm) − You can directly read the schema using parsers library.
+- **Step 3** − Serialize the data using the serialization API provided for Avro, which is found in the package org.apache.avro.specific.
+- **Step 4** − Deserialize the data using deserialization API provided for Avro, which is found in the package org.apache.avro.specific.
+
+ ### Creating Avro Schemas
+The Avro schema is created in JavaScript Object Notation (JSON) document format.It is created in one of the following ways −
+- A JSON string
+- A JSON object
+- A JSON array
+
+**Example − The following example shows a schema**
+
+```json
+{
+   "type" : "record",
+   "namespace" : "Uni_Stuttgart",
+   "name" : "Student",
+   "fields" : [
+      { "name" : "Name" , "type" : "string" },
+      { "name" : "Age" , "type" : "int" }
+   ]
+}
+```
+### Data Types of Avro: 
+
+Primitive Data Types.       
+- null                      
+- integer
+- long
+- float
+- double
+- bytes
+- string
+
+Complex Data Types.
+- Records 
+- Enums 
+- Arrays 
+- Maps 
+- Unions
+- Fixed
+
+
+
+## Pros of Apache Avro
+
+- The data storage is compact and efficient. Avro stores both the data definition and the data together in one message or file.
+- Avro is robust support for data schemas that change over time — often called schema evolution.
+- Avro store serialized values in binary format using less space. These values are stored without any metadata.
+- Remote procedure call (RPC).
+
+## Cons of Apache Avro
+- Potentially slower serialization.
+- In order to read/write data, need a schema.
+
+### Some Research Papers:
+
+- [Apache Avro](https://link.springer.com/chapter/10.1007/978-1-4842-2199-0_7)
+- [Performance evaluation of object serialization libraries in XML, JSON and binary formats](https://ieeexplore.ieee.org/abstract/document/6215346)
+
