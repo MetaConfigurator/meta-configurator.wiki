@@ -146,7 +146,7 @@ The Avro schema is created in JavaScript Object Notation (JSON) document format.
 ```
 ### Data Types of Avro: 
 
-Primitive Data Types.       
+**Primitive Data Types.**       
 - null                      
 - integer
 - long
@@ -155,7 +155,7 @@ Primitive Data Types.
 - bytes
 - string
 
-Complex Data Types.
+**Complex Data Types.**
 - Records 
 - Enums 
 - Arrays 
@@ -165,14 +165,14 @@ Complex Data Types.
 
 
 
-## Pros of Apache Avro
+### Pros of Apache Avro
 
 - The data storage is compact and efficient. Avro stores both the data definition and the data together in one message or file.
 - Avro is robust support for data schemas that change over time — often called schema evolution.
 - Avro store serialized values in binary format using less space. These values are stored without any metadata.
 - Remote procedure call (RPC).
 
-## Cons of Apache Avro
+### Cons of Apache Avro
 - Potentially slower serialization.
 - In order to read/write data, need a schema.
 
