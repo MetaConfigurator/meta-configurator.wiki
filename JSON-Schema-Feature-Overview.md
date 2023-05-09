@@ -20,6 +20,7 @@
 |                  | 2.6 examples               | Easy       | High     | placeholder      | all         | use examples for autocomplete and in new files     |
 |                  | 2.7 default                | Easy       | High     | tooltip          | all         | default value is displayed in some way             |
 |                  | 2.8 union types            | Hard       | High     | combobox (?)     | all         |                                                    |
+|                  | 2.9 deprecated             | Easy       | Low      | tooltip          | all         | deprecated fields should be hidden by default      |
 | 3 Constraints    | 3.1 string length          | Easy       | High     | text field       | string      |                                                    |
 |                  | 3.2 pattern                | Easy       | High     | text field       | string      | Required pattern is shown and validated            |
 |                  | 3.3 number range           | Easy       | High     | numeric field    | number, int | Number field is limited by the range               |
@@ -432,6 +433,20 @@ so it becomes an array of strings.
 
 A remark about the JSON schema specification: the `type` keyword not a required keyword.
 If it is not given, the property can be of any type, i.e., a union of all types.
+
+### 2.9 deprecated
+
+> The deprecated keyword is a boolean that indicates that the instance value the keyword applies to should not be used and may be removed in the future.
+
+```JSON
+{
+  "type": "string",
+  "deprecated": true
+}
+```
+
+The text field not be shown if the deprecated field is not given in the data (and it is not required).
+If the deprecated field is given, the text field should be shown but marked as deprecated (e.g., grayed out).
 
 ## Level 3
 
