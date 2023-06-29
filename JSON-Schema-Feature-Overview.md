@@ -9,7 +9,7 @@
 |                  | 1.3 Integer                | Easy       | High     | numeric field    | integer     |                                                    |
 |                  | 1.4 Boolean                | Easy       | High     | toggle/checkbox  | boolean     |                                                    |
 |                  | 1.5 Null                   | Easy       | High     | constant field   | null        |                                                    |
-|                  | 1.6 Name                   | Easy       | High     | all              | all         | name of properties is shown                        |
+|   [x]               | 1.6 Name                   | Easy       | High     | all              | all         | name of properties is shown                        |
 |                  | 1.7 Metadata               | Easy       | Medium   | top of gui       |             | metadata like schema description is shown          |
 |                  | 1.8 Descriptions           | Medium     | High     | all              | all         | property descriptions are shown                    |
 | 2 Basic          | 2.1 Absence                | Medium     | Medium   | all              | all         | absence of value is visible, values can be removed |
