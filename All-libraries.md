@@ -1,4 +1,3 @@
-hello
 | Name of library | Purpose | license |
 | -------- | -------- | -------- |
 | @fortawesome/fontawesome-svg-core| Content 2| Content 3|
