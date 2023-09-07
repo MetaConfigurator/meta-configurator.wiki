@@ -48,19 +48,21 @@
 | node-fetch@3.3.1| node-fetch is a JavaScript library that provides a minimalistic and efficient way to make HTTP requests in Node.js. It allows you to fetch resources from web servers and work with HTTP responses.| Content 6|
 | npm-run-all@4.1.5| npm-run-all is a Node.js library that allows you to run multiple npm scripts in parallel or sequentially. It simplifies the task of managing complex build processes and script execution in Node.js projects.| Content 6|
 | pinia@2.1.1| Pinia is a state management library for Vue.js applications. It provides a simple and efficient way to manage application state, with a focus on reactivity and TypeScript support.| Content 6|
-| postcss@8.4.23| Content 5| Content 6|
-| prettier@2.8.7| Content 5| Content 6|
-| pretty-quick@3.1.3| Content 5| Content 6|
-| primeicons@6.0.1| Content 5| Content 6|
-| primevue@3.29.2| Content 5| Content 6|
-| tailwindcss@3.3.2| Content 5| Content 6|
-| typescript@5.0.4| Content 5| Content 6|
-| vite@4.3.9| Content 5| Content 6|
-| vitest@0.30.1| Content 5| Content 6|
-| vue-router@4.2.0| Content 5| Content 6|
-| vue-tsc@1.6.5| Content 5| Content 6|
-| vue@3.3.4| Content 5| Content 6|
-| yaml@2.3.1| Content 5| Content 6|
+| postcss@8.4.23| PostCSS is a JavaScript library for transforming CSS styles using JavaScript plugins. It enables you to automate tasks like CSS minification, autoprefixing, and custom CSS transformations in your web development workflow. | Content 6|
+| prettier@2.8.7| Prettier is an opinionated code formatter for various programming languages, including JavaScript, TypeScript, HTML, CSS, and more. It enforces a consistent code style and automatically formats code for improved readability and maintainability.| Content 6|
+| pretty-quick@3.1.3| pretty-quick is a tool that runs Prettier on your changed files within a Git repository. It automates code formatting and helps maintain consistent code style in your projects by formatting only the files that have been modified.| Content 6|
+| primeicons@6.0.1| primeicons is a collection of icons designed for use with PrimeFaces, a popular UI component library for JavaServer Faces (JSF) applications. It provides a set of icons that can be used to enhance the visual appeal of JSF-based web applications.| Content 6|
+| primevue@3.29.2| primevue is a Vue.js UI component library that provides a rich set of customizable UI components for building web applications. It simplifies the development process by offering pre-designed and highly adaptable components for Vue.js projects. | Content 6|
+| tailwindcss@3.3.2| Tailwind CSS is a utility-first CSS framework that enables developers to rapidly build modern, responsive, and customizable web interfaces. It provides a set of pre-designed utility classes to streamline the styling and layout of web applications.| Content 6|
+| typescript@5.0.4| TypeScript is a programming language and compiler that adds static typing to JavaScript. It enables developers to write safer and more maintainable code by catching type-related errors during development and transpiling to JavaScript for execution in browsers and Node.js.| Content 6|
+| vite@4.3.9| Vite is a build tool for modern web development that focuses on fast development and optimized production builds. It leverages native ES modules to deliver speedy development server startup and efficient production bundling for JavaScript and other web assets.| Content 6|
+| vitest@0.30.1| vitest is a test runner and testing utility for Vue.js applications. It simplifies the process of writing and running tests for Vue components and applications, providing tools for efficient testing, debugging, and code coverage reporting.| Content 6|
+| vue-router@4.2.0| vue-router is the official router for Vue.js applications. It provides a client-side routing system that allows you to navigate between different views and components in your Vue.js projects.| Content 6|
+| vue-tsc@1.6.5|vue-tsc is a command-line tool that provides TypeScript type checking and compilation support for Vue.js single-file components. It helps developers enforce type safety in Vue.js projects using TypeScript.| Content 6|
+| vue@3.3.4| | Library Name   | Purpose                                                      |
+| -------------- | ------------------------------------------------------------ |
+| vue@3.3.4      | Vue.js is a progressive JavaScript framework for building user interfaces. It simplifies the development of interactive web applications by providing a declarative and component-based approach to UI development. Vue.js is known for its flexibility, performance, and ease of integration with other libraries and projects.| Content 6|
+| yaml@2.3.1| YAML (YAML Ain't Markup Language) is a human-readable data serialization format. It is often used for configuration files and data exchange between languages with different data structures. YAML provides a simple and expressive way to represent structured data while being easy for humans to read and write.| Content 6|
 
 
 
