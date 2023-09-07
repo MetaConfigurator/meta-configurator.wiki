@@ -59,8 +59,6 @@
 | vitest@0.30.1| vitest is a test runner and testing utility for Vue.js applications. It simplifies the process of writing and running tests for Vue components and applications, providing tools for efficient testing, debugging, and code coverage reporting.| Content 6|
 | vue-router@4.2.0| vue-router is the official router for Vue.js applications. It provides a client-side routing system that allows you to navigate between different views and components in your Vue.js projects.| Content 6|
 | vue-tsc@1.6.5|vue-tsc is a command-line tool that provides TypeScript type checking and compilation support for Vue.js single-file components. It helps developers enforce type safety in Vue.js projects using TypeScript.| Content 6|
-| vue@3.3.4| | Library Name   | Purpose                                                      |
-| -------------- | ------------------------------------------------------------ |
 | vue@3.3.4      | Vue.js is a progressive JavaScript framework for building user interfaces. It simplifies the development of interactive web applications by providing a declarative and component-based approach to UI development. Vue.js is known for its flexibility, performance, and ease of integration with other libraries and projects.| Content 6|
 | yaml@2.3.1| YAML (YAML Ain't Markup Language) is a human-readable data serialization format. It is often used for configuration files and data exchange between languages with different data structures. YAML provides a simple and expressive way to represent structured data while being easy for humans to read and write.| Content 6|
 
