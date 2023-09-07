@@ -1,12 +1,12 @@
 | Name of library | Purpose | license |
 | -------- | -------- | -------- |
-| @fortawesome/fontawesome-svg-core| Provides core functionality for working with Font Awesome SVG icons.| Content 3|
-| @fortawesome/free-brands-svg-icons@6.4.0| Provides a collection of free brand logos and icons in SVG format.| Content 6|
-| @fortawesome/free-regular-svg-icons@6.4.0|  Provides a collection of free regular style icons in SVG format.| Content 3|
-| @fortawesome/free-solid-svg-icons@6.4.0|  Provides a collection of free solid style icons in SVG format. | Content 6|
-| @fortawesome/vue-fontawesome@3.0.3 | Allows you to easily integrate Font Awesome icons into Vue.js applications.| Content 3|
-| @ls-lint/ls-lint@1.11.2| Provides a tool for linting and analyzing code to maintain consistent code quality and style. | Content 6|
-| @rushstack/eslint-patch@1.2.0| A utility for patching ESLint configurations to support Rush projects.| Content 3|
+| @fortawesome/fontawesome-svg-core| Provides core functionality for working with Font Awesome SVG icons.| MIT License|
+| @fortawesome/free-brands-svg-icons@6.4.0| Provides a collection of free brand logos and icons in SVG format.| MIT License|
+| @fortawesome/free-regular-svg-icons@6.4.0|  Provides a collection of free regular style icons in SVG format.| MIT License|
+| @fortawesome/free-solid-svg-icons@6.4.0|  Provides a collection of free solid style icons in SVG format. | MIT License|
+| @fortawesome/vue-fontawesome@3.0.3 | Allows you to easily integrate Font Awesome icons into Vue.js applications.| MIT License|
+| @ls-lint/ls-lint@1.11.2| Provides a tool for linting and analyzing code to maintain consistent code quality and style. | MIT License|
+| @rushstack/eslint-patch@1.2.0| A utility for patching ESLint configurations to support Rush projects.| MIT License|
 | @tsconfig/node18@2.0.1| Provides TypeScript configuration settings tailored for Node.js version 18.| Content 6|
 | @types/jsdom@21.1.1| Provides TypeScript type definitions for the JSDOM library, enabling static type checking when working with JSDOM in TypeScript projects.| Content 3|
 | @types/json-pointer@1.0.31| Provides TypeScript type definitions for working with JSON Pointer, a way to reference specific parts of a JSON document.| Content 6|
