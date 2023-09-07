@@ -14,7 +14,28 @@ hello
 | @types/jsdom@21.1.1| Content 2| Content 3|
 | @types/json-pointer@1.0.31| Content 5| Content 6|
 | @types/node@18.16.12| Content 2| Content 3|
+|  @types/yaml@1.9.7| Content 5| Content 6|
+| @typescript-eslint/eslint-plugin@5.59.6| Content 5| Content 6|
+|  @vitejs/plugin-vue-jsx@3.0.1| Content 5| Content 6|
+| @vitejs/plugin-vue@4.2.3| Content 5| Content 6|
+| @vitest/coverage-c8@0.30.1| Content 5| Content 6|
+| @vue/eslint-config-prettier@7.1.0| Content 2| Content 3|
+| @vue/eslint-config-typescript@11.0.3| Content 5| Content 6|
+|  @vue/test-utils@2.3.2| Content 2| Content 3|
+|  @vue/tsconfig@0.4.0| Content 5| Content 6|
+| @vueuse/core@10.2.1| Content 2| Content 3|
+| ajv-formats@2.1.1| Content 5| Content 6|
+| ajv@8.12.0| Content 2| Content 3|
+| autoprefixer@10.4.14| Content 5| Content 6|
+| brace@0.11.1| Content 2| Content 3|
+| editorconfig-checker@5.0.1| Content 5| Content 6|
+| Content 1| Content 2| Content 3|
 | Content 4| Content 5| Content 6|
+| Content 1| Content 2| Content 3|
 | Content 4| Content 5| Content 6|
+| Content 1| Content 2| Content 3|
 | Content 4| Content 5| Content 6|
+| Content 1| Content 2| Content 3|
+| Content 4| Content 5| Content 6|
+
 
