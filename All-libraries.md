@@ -1,4 +1,6 @@
-| Name of library | Purpose | license |
+## Here is the list of dependencies that are used in our Project.
+
+| Name of library & version | Purpose | license |
 | -------- | -------- | -------- |
 | @fortawesome/fontawesome-svg-core| Provides core functionality for working with Font Awesome SVG icons.| MIT License|
 | @fortawesome/free-brands-svg-icons@6.4.0| Provides a collection of free brand logos and icons in SVG format.| MIT License|
@@ -54,7 +56,7 @@
 | primeicons@6.0.1| primeicons is a collection of icons designed for use with PrimeFaces, a popular UI component library for JavaServer Faces (JSF) applications. It provides a set of icons that can be used to enhance the visual appeal of JSF-based web applications.| MIT License|
 | primevue@3.29.2| primevue is a Vue.js UI component library that provides a rich set of customizable UI components for building web applications. It simplifies the development process by offering pre-designed and highly adaptable components for Vue.js projects. | MIT License|
 | tailwindcss@3.3.2| Tailwind CSS is a utility-first CSS framework that enables developers to rapidly build modern, responsive, and customizable web interfaces. It provides a set of pre-designed utility classes to streamline the styling and layout of web applications.| MIT License|
-| typescript@5.0.4| TypeScript is a programming language and compiler that adds static typing to JavaScript. It enables developers to write safer and more maintainable code by catching type-related errors during development and transpiling to JavaScript for execution in browsers and Node.js.| MIT License|
+| typescript@5.0.4| TypeScript is a programming language and compiler that adds static typing to JavaScript. It enables developers to write safer and more maintainable code by catching type-related errors during development and transpiling to JavaScript for execution in browsers and Node.js.| Apache License 2.0|
 | vite@4.3.9| Vite is a build tool for modern web development that focuses on fast development and optimized production builds. It leverages native ES modules to deliver speedy development server startup and efficient production bundling for JavaScript and other web assets.| MIT License|
 | vitest@0.30.1| vitest is a test runner and testing utility for Vue.js applications. It simplifies the process of writing and running tests for Vue components and applications, providing tools for efficient testing, debugging, and code coverage reporting.| MIT License|
 | vue-router@4.2.0| vue-router is the official router for Vue.js applications. It provides a client-side routing system that allows you to navigate between different views and components in your Vue.js projects.| MIT License|
