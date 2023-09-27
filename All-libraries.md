@@ -1,7 +1,8 @@
 ## Here is the list of dependencies that are used in our Project.
-### For the libraries under the "@fortawesome" namespace, we use the CC BY 4.0 License.
+**For the libraries under the "@fortawesome" namespace, we use the CC BY 4.0 License.**
+
 | Name of library & version | Purpose | license 
-| -------- | -------- | -------- | -------- |
+| -------- | -------- | -------- | 
 | @fortawesome/fontawesome-svg-core| Provides core functionality for working with Font Awesome SVG icons.| MIT License|
 | @fortawesome/free-brands-svg-icons@6.4.0| Provides a collection of free brand logos and icons in SVG format.| MIT License|
 | @fortawesome/free-regular-svg-icons@6.4.0|  Provides a collection of free regular style icons in SVG format.| MIT License|
@@ -63,7 +64,6 @@
 | vue-tsc@1.6.5|vue-tsc is a command-line tool that provides TypeScript type checking and compilation support for Vue.js single-file components. It helps developers enforce type safety in Vue.js projects using TypeScript.| MIT License|
 | vue@3.3.4      | Vue.js is a progressive JavaScript framework for building user interfaces. It simplifies the development of interactive web applications by providing a declarative and component-based approach to UI development. Vue.js is known for its flexibility, performance, and ease of integration with other libraries and projects.| MIT License|
 | yaml@2.3.1| YAML is a human-readable data serialization format. It is often used for configuration files and data exchange between languages with different data structures. YAML provides a simple and expressive way to represent structured data while being easy for humans to read and write.| MIT License|
-
 
 
 
