@@ -1,8 +1,8 @@
-## Here is the list of dependencies that are used in our Project.
-**For the libraries under the "@fortawesome" namespace, we use the CC BY 4.0 License.**
+## Dependencies.
 
 | Name of library & version | Purpose | license 
 | -------- | -------- | -------- | 
+| Font Awesome Icons | Icons | CC BY 4.0 |
 | @fortawesome/fontawesome-svg-core| Provides core functionality for working with Font Awesome SVG icons.| MIT License|
 | @fortawesome/free-brands-svg-icons@6.4.0| Provides a collection of free brand logos and icons in SVG format.| MIT License|
 | @fortawesome/free-regular-svg-icons@6.4.0|  Provides a collection of free regular style icons in SVG format.| MIT License|
