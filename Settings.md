@@ -26,8 +26,7 @@ _MetaConfigurator settings_
 			 - Default: `14`
 			 - Range: between 10 and 40
  - <b id="#/properties/guiEditor">guiEditor</b>
-	 - _GUI Editor related settings belong here._
-	 
+	 _GUI Editor related settings belong here._
 	 - **_Properties_**
 		 - <b id="#/properties/guiEditor/properties/maximumDepth">maximumDepth</b>
 			 - _The maximum depth of the GUI editor. If the depth of the configuration object is higher, the GUI editor will not show the deeper levels, but they can be navigated by clicking on the property name_
