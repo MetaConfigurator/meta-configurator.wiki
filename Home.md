@@ -1,3 +1,7 @@
 Wikipage
 
-This wiki is under construction
+This is the wiki page about our project **Meta Configurator**
+
+# Contents
+
+- []
