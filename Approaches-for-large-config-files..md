@@ -1,4 +1,4 @@
-# Question1
+# Question 1
 
 1. How do people deal with configuration files in practice especially if they are large?
 - In practice, dealing with large configuration files like JSON or YAML often involves a combination of techniques and tools. Here's how people typically handle such configuration files:
