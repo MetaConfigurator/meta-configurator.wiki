@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-Note that you can find detailed information about our project in [our paper]()
+Note that you can find detailed information about our project in [our paper](https://github.com/PaulBredl/meta-configurator/tree/main/paper/userstudy)
 
 # Contents
 
