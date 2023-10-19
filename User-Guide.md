@@ -1,5 +1,3 @@
-# User Guide
-
 This user guide provides an overview of the workflow of our tool.
 ![image](https://github.com/PaulBredl/config-assistant/assets/34026908/8f391ec8-fc04-415b-8509-1925ca86a5ed)
 
