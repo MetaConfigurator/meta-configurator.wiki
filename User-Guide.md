@@ -1,7 +1,8 @@
 # User Guide
 
 This user guide provides an overview of the workflow of our tool.
-<img width="1495" alt="workflow" src="https://github.com/PaulBredl/config-assistant/assets/129445010/7578b42f-85f0-4dbf-941d-74a6e378ca7f">
+![image](https://github.com/PaulBredl/config-assistant/assets/34026908/8f391ec8-fc04-415b-8509-1925ca86a5ed)
+
 You can follow these steps:
 
 1. Open our tool by clicking on this link: ConfigAssistant.(https://paulbredl.github.io/config-assistant/)
