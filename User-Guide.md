@@ -1,9 +1,8 @@
-This user guide provides an overview of the workflow of our tool.
-![image](https://github.com/PaulBredl/config-assistant/assets/34026908/8f391ec8-fc04-415b-8509-1925ca86a5ed)
+This user guide provides an basic overview of our tool.
 
 You can follow these steps:
 
-1. Open our tool by clicking on this link: ConfigAssistant.(https://paulbredl.github.io/config-assistant/)
+1. You can check our our web playground at [this link](https://paulbredl.github.io/config-assistant/)
 
 2. Select the schema either from the dialog directly once the page opens or in the Schema Editor, where you also have the option to choose the schema.
 <img width="1200" alt="Dailog" src="https://github.com/PaulBredl/config-assistant/assets/129445010/5f40be01-d53b-4cc5-98c8-7a83dc065f3a">
