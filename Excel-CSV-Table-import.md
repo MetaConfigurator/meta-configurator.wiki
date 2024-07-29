@@ -36,10 +36,6 @@ The tool automatically detects what delimiter and decimal separator the CSV file
 
 <img width="556" alt="Screenshot 2024-07-29 at 13 01 28" src="https://github.com/user-attachments/assets/57b23f6c-9c2f-4dea-9b02-aa64dca69c1d">
 
-Optionally make adjustments to the _JSON Property Identifier_ names. These are the names that will be used in the JSON document and schema after import.
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/767b6a35-75ea-4f4e-9893-b004c43a04bc">
-
 ## 2.5 Press the _Import_ button to import the data and generate the schema for it.
 
 <img width="573" alt="Screenshot 2024-07-29 at 12 59 57" src="https://github.com/user-attachments/assets/0b7346f6-f998-4146-b48e-2877888dc1f0">
