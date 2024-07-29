@@ -71,3 +71,12 @@ All of the information of the corresponding zip codes would then be imported dir
 ## 3.6. Successful CSV expansion
 
 <img width="460" alt="image" src="https://github.com/user-attachments/assets/9a9f6b1d-2101-4f13-9635-81a72abbf002">
+
+
+# 4. Using MetaConfigurator to edit data
+
+Edit the data either using the left panel (raw text editor), or by using the graphical user interface on the right side.
+
+<img width="1128" alt="image" src="https://github.com/user-attachments/assets/3823268e-1314-4e6a-96ee-7192600f117e">
+
+
