@@ -87,5 +87,24 @@ Click the arrows to expand or collapse objects.
 
 # 5. Using MetaConfigurator to edit the schema
 
+The schema is a file, which defines how the data has to look like and which constraints it has to comply with.
+It can be edited, to change the name or datatype of properties, add or remove properties, add constraints (e.g., minimum length of a string) and more.
+When importing the CSV files in chapter 3 and 4, we let MetaConfigurator automatically generate the corresponding schema. 
+This generated schema can then be tweaked by hand. 
+
+Navigate to the _Schema Editor_ view by clicking in _Data Editor_ on top left and then clicking on _Schema Editor_.
+
+<img width="300" alt="Screenshot 2024-07-29 at 15 22 23" src="https://github.com/user-attachments/assets/efabada1-20d0-424c-8d98-922cc1c4e89d">
+
+<img width="968" alt="image" src="https://github.com/user-attachments/assets/889beec6-3a88-42b7-ba45-3c9c49464ebb">
+
+On the top toolbar, the panels to display can be changed. For example, a schema diagram view can be opened and the text editor view closed.
+
+<img width="349" alt="Screenshot 2024-07-29 at 15 30 45" src="https://github.com/user-attachments/assets/c27c160e-0961-4627-922d-4c5c114e7185">
+
+<img width="986" alt="image" src="https://github.com/user-attachments/assets/c295f2d0-5408-4ff0-a277-fdd988e2378c">
+
+
+
 
 
