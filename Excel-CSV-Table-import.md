@@ -34,7 +34,7 @@ The tool automatically detects what delimiter and decimal separator the CSV file
 
 ## 2.4 Keep the _Independent Table_ and _Infer and generate schema for the data_ options selected. 
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/14bfd492-cbdd-4c2f-b73d-ae3d43508936">
+<img width="556" alt="Screenshot 2024-07-29 at 13 01 28" src="https://github.com/user-attachments/assets/57b23f6c-9c2f-4dea-9b02-aa64dca69c1d">
 
 Optionally make adjustments to the _JSON Property Identifier_ names. These are the names that will be used in the JSON document and schema after import.
 
@@ -42,7 +42,4 @@ Optionally make adjustments to the _JSON Property Identifier_ names. These are t
 
 ## 2.5 Press the _Import_ button to import the data and generate the schema for it.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/d5973b35-d3cd-414d-ad63-2f81d7966144">
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/5a5cd66a-c1f9-482a-84b0-c43ae7bf2906">
-
+<img width="573" alt="Screenshot 2024-07-29 at 12 59 57" src="https://github.com/user-attachments/assets/0b7346f6-f998-4146-b48e-2877888dc1f0">
