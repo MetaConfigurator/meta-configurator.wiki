@@ -76,7 +76,10 @@ All of the information of the corresponding zip codes would then be imported dir
 # 4. Using MetaConfigurator to edit data
 
 Edit the data either using the left panel (raw text editor), or by using the graphical user interface on the right side.
+Changes are synchronised across both panels.
 
 <img width="1128" alt="image" src="https://github.com/user-attachments/assets/3823268e-1314-4e6a-96ee-7192600f117e">
+
+
 
 
