@@ -80,6 +80,12 @@ Changes are synchronised across both panels.
 
 <img width="1128" alt="image" src="https://github.com/user-attachments/assets/3823268e-1314-4e6a-96ee-7192600f117e">
 
+Click the arrows to expand or collapse objects.
+
+<img width="752" alt="Screenshot 2024-07-29 at 14 43 57" src="https://github.com/user-attachments/assets/0054ad8e-aa9b-4514-a599-b04e171e0847">
+
+
+# 5. Using MetaConfigurator to edit the schema
 
 
 
