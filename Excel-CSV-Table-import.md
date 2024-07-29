@@ -49,11 +49,7 @@ The tool automatically detects what delimiter and decimal separator the CSV file
 
 ## 3.1 Press _Import Data_
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/95a00463-f0c5-48c9-9436-ffeef8c9ade0">
-
 ## 3.2 Press _Import CSV Data_
-
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/1b7ec439-cf93-4112-a130-eeccde56455e">
 
 ## 3.3 Select your second CSV Document in the Dialog that opened up
 
@@ -69,3 +65,9 @@ Example:
 In chapter 2 we import a table with persons, containing their names, birthdate and address city zip code.
 Using chapter 3, we could then expand the zip code property by using a second table which stores information about each zip code (e.g., written name of the city, population, name of state). 
 All of the information of the corresponding zip codes would then be imported directly into the properties of each person.
+
+## 3.5 Press the _Import_ button
+
+## 3.6. Successful CSV expansion
+
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/9a9f6b1d-2101-4f13-9635-81a72abbf002">
