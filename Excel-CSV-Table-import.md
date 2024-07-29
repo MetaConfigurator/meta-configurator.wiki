@@ -39,3 +39,24 @@ The tool automatically detects what delimiter and decimal separator the CSV file
 ## 2.5 Press the _Import_ button to import the data and generate the schema for it.
 
 <img width="573" alt="Screenshot 2024-07-29 at 12 59 57" src="https://github.com/user-attachments/assets/0b7346f6-f998-4146-b48e-2877888dc1f0">
+
+## 2.6 Successful CSV import
+
+<img width="435" alt="image" src="https://github.com/user-attachments/assets/f7e6f63f-8b8c-4fae-8632-88b009f5a06b">
+
+
+# 3. Merging the existing data with a second CSV file (analogous to SQL JOIN operation)
+
+## 3.1 Press _Import Data_
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/95a00463-f0c5-48c9-9436-ffeef8c9ade0">
+
+## 3.2 Press _Import CSV Data_
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/1b7ec439-cf93-4112-a130-eeccde56455e">
+
+## 3.3 Select your second CSV Document in the Dialog that opened up
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e21459c1-33d9-4894-8c24-2a9328129436">
+
+## 3.4 
