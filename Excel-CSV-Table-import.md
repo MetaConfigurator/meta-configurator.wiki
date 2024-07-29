@@ -59,4 +59,13 @@ The tool automatically detects what delimiter and decimal separator the CSV file
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e21459c1-33d9-4894-8c24-2a9328129436">
 
-## 3.4 
+## 3.4 Select the _Expand with Lookup Table_ option
+
+<img width="842" alt="Screenshot 2024-07-29 at 13 08 37" src="https://github.com/user-attachments/assets/f973b4d5-85e8-402d-9aef-603f10918daf">
+
+In _A_ select the column from your new CSV, which is the primary key. The values in this column must be identical to the values of a given property _C_ of table _B_ of the already imported CSV.
+
+Example:
+In chapter 2 we import a table with persons, containing their names, birthdate and address city zip code.
+Using chapter 3, we could then expand the zip code property by using a second table which stores information about each zip code (e.g., written name of the city, population, name of state). 
+All of the information of the corresponding zip codes would then be imported directly into the properties of each person.
