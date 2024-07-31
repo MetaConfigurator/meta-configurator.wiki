@@ -1,3 +1,19 @@
+# Motivation
+
+This tutorial is based on the real application of MetaConfigurator in the field of chemistry.
+
+Traditionally, in many research fields and also in industry, Microsoft Excel files are used to organise data.
+While Excel is user friendly and many professionals have good Excel skills, data in Excel sheets is intended mainly for human use and lack good machine readability.
+
+To get the full benefits of modern tools and automated data processing (e.g., running Python code on data, machine learning, etc.), the data must be brought into a machine readable format. 
+This can be done by hand, which is tedious.
+
+However, MetaConfigurator offers an easy solution: by the press of a few buttons, Excel tables can be imported by MetaConfigurator, into a standardised machine readable format called JSON. 
+Also, MetaConfigurator generates something called a "schema", which will come in useful when you want to share your data with others. 
+It is used for communicating the format and structure of your data and allows validation and more.
+
+
+
 # 1. Save Microsoft Excel file as CSV
 
 Skip this step if you already have your data in the CSV format.
@@ -104,6 +120,11 @@ On the top toolbar, the panels to display can be changed. For example, a schema 
 
 <img width="986" alt="image" src="https://github.com/user-attachments/assets/c295f2d0-5408-4ff0-a277-fdd988e2378c">
 
+
+# 6. Reaping the benefits: Application
+
+Once your data is in the machine readable JSON format, programming languages, tools, machine learning and more can be applied on your data.
+This chapter provides an application example based on the Chemistry data we imported in the previous chapters.
 
 
 
