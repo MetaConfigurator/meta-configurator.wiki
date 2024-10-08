@@ -1,4 +1,4 @@
-ConfigAssistant supports JSON schema version 2020-12, although our GUI editor does not fully support all keywords of this draft. 
+MetaConfigurator supports JSON schema version 2020-12, although our GUI editor does not fully support all keywords of this draft. 
 This table shows the support status for all keywords.
 Not that we use ajv for schema validation, so for the validation, all keywords are fully supported.
 
