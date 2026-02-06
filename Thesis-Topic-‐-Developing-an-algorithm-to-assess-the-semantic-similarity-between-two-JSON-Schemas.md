@@ -138,7 +138,7 @@ Same, as the following schema:
 ```
 
 Hence the challenge of this thesis is predominantly of logical nature.
-Possibly to determine the semantic similarity, it might be useful to normalize the JSON schema in a certain way, for example by bringing it into the disjunctive normal form as done in [1]. Related source code: https://github.com/sdbs-uni-p/JSONSchemaWitnessGeneration.
+Possibly to determine the semantic similarity, it might be useful to normalize the JSON schema in a certain way, for example by bringing it into the disjunctive normal form as done in [2]. Related source code: https://github.com/sdbs-uni-p/JSONSchemaWitnessGeneration.
 The paper regarding JEDI might also be a useful reference [1].
 
 While naïve similarity comparisons are used in current work to evaluate the performance for JSON-schema-related tasks, a new sophisticated algorithm for semantic similarity assessment would help make these evaluations much more reliable and trustworthy. 
